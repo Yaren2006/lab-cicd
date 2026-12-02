@@ -61,7 +61,7 @@ def raiz(resp: Response):
 @app.get("/health")
 def health(resp: Response):
     cerrar(resp)
-    if os.getenv("ROMPER_HEALTH") == "1":
+    if True:
         resp.status_code = 500
         return {"ok": False, "replica": REPLICA}
     return {"ok": True, "replica": REPLICA}
